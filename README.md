@@ -9,7 +9,6 @@ I'm building my skills in generative AI and cloud technologies, and sharing usef
 - Working toward a qualifying **Microsoft Certification** or **Microsoft Applied Skills** credential.
 
 ## Recommended Microsoft Learn Resources
-
-- [Introduction to generative AI and agents](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/?wt.mc_id=studentamb_674780) — explore the fundamentals of generative AI and AI agents.
+- [Introduction to generative AI and agents](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/?wt.mc_id=studentamb_674780) — `https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/?wt.mc_id=studentamb_674780`
 
 I share learning resources organically and focus on learning, building, and helping others get started.
