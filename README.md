@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Shyam 👋
 
-<!--
-**shyamsasim-del/shyamsasim-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm building my skills in generative AI and cloud technologies, and sharing useful Microsoft Learn resources with my community as a **Microsoft Student Ambassador — Community Influencer**.
 
-Here are some ideas to get you started:
+## Microsoft Learn progress
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Completed [Introduction to generative AI and agents](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/?wt.mc_id=studentamb_674780) — **7/7 units**, **100% assessment**, **800 XP**.
+- Community Influencer goal: **250 Preferred Visitors**.
+- Working toward a qualifying **Microsoft Certification** or **Microsoft Applied Skills** credential.
+
+## Recommended Microsoft Learn Resources
+
+- [Introduction to generative AI and agents](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/?wt.mc_id=studentamb_674780) — explore the fundamentals of generative AI and AI agents.
+
+I share learning resources organically and focus on learning, building, and helping others get started.
