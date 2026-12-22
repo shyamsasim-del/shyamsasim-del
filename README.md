@@ -1,4 +1,4 @@
-# Hi, I'm Shyam 👋
+# Hi, I'm Shyam M 👋
 
 I'm building my skills in generative AI and cloud technologies, and sharing useful Microsoft Learn resources with my community as a **Microsoft Student Ambassador — Community Influencer**.
 
